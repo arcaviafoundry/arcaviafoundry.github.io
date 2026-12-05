@@ -13,11 +13,22 @@
   .date { color: #d6cbdc; opacity: .8; margin-bottom: 28px; }
   hr { border: 0; border-top: 1px solid #4a3d70; margin: 44px 0; }
   a { color: #e2b95c; }
+  .langs { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 24px; }
+  .langs button { font: inherit; font-size: 15px; font-weight: 600; color: #f6eedf; background: #3a3168; border: 1px solid #4a3d70;
+    border-radius: 999px; padding: 6px 16px; cursor: pointer; }
+  .langs button[aria-pressed="true"] { background: #e2b95c; color: #221d47; border-color: #e2b95c; }
+  section[hidden] { display: none; }
 </style>
 </head>
 <body>
 <main>
 <!-- Oyunun adı: Türkçe "Gözünü Kapat", diğer diller "Doze and Go". Ad değişince başlık, <title> ve iki bölüm güncellenmeli. -->
+<nav class="langs" aria-label="Dil / Language">
+  <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+  <button type="button" data-lang="en" aria-pressed="false">EN</button>
+</nav>
+
+<section lang="tr" id="tr">
 <h1>Gözünü Kapat – Gizlilik politikası</h1>
 <p class="date">Son güncelleme: 5 Aralık 2026</p>
 
@@ -41,9 +52,10 @@
 <h2>İletişim</h2>
 <p>Sorular için: <a href="mailto:arcaviafoundry.support@gmail.com">arcaviafoundry.support@gmail.com</a></p>
 
-<hr>
+</section>
 
-<h1 lang="en">Doze and Go – Privacy policy</h1>
+<section lang="en" id="en" hidden>
+<h1>Doze and Go – Privacy policy</h1>
 <p class="date">Last updated: December 5, 2026</p>
 
 <p>This policy covers the Android game <b>Doze and Go</b> (<b>Gözünü Kapat</b> in Turkish), published by Arcavia Foundry.</p>
@@ -65,6 +77,26 @@
 
 <h2>Contact</h2>
 <p>Questions: <a href="mailto:arcaviafoundry.support@gmail.com">arcaviafoundry.support@gmail.com</a></p>
+</section>
 </main>
+<script>
+// Dil: adresteki #tr / #en, yoksa tarayıcının dili (Türkçe değilse İngilizce)
+(function () {
+  function show(lang) {
+    document.documentElement.lang = lang;
+    document.getElementById("tr").hidden = lang !== "tr";
+    document.getElementById("en").hidden = lang !== "en";
+    document.querySelectorAll(".langs button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+    });
+    document.title = lang === "tr" ? "Gözünü Kapat – Gizlilik politikası" : "Doze and Go – Privacy policy";
+  }
+  document.querySelectorAll(".langs button").forEach(function (b) {
+    b.addEventListener("click", function () { show(b.dataset.lang); history.replaceState(null, "", "#" + b.dataset.lang); });
+  });
+  var h = location.hash.slice(1);
+  show(h === "tr" || h === "en" ? h : ((navigator.language || "").toLowerCase().indexOf("tr") === 0 ? "tr" : "en"));
+})();
+</script>
 </body>
 </html>
