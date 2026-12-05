@@ -28,7 +28,7 @@
   <button type="button" data-lang="en" aria-pressed="false">EN</button>
 </nav>
 
-<section lang="tr" id="tr">
+<section lang="tr" id="metin-tr">
 <h1>Gözünü Kapat – Gizlilik politikası</h1>
 <p class="date">Son güncelleme: 5 Aralık 2026</p>
 
@@ -54,7 +54,7 @@
 
 </section>
 
-<section lang="en" id="en" hidden>
+<section lang="en" id="metin-en" hidden>
 <h1>Doze and Go – Privacy policy</h1>
 <p class="date">Last updated: December 5, 2026</p>
 
@@ -84,8 +84,8 @@
 (function () {
   function show(lang) {
     document.documentElement.lang = lang;
-    document.getElementById("tr").hidden = lang !== "tr";
-    document.getElementById("en").hidden = lang !== "en";
+    document.getElementById("metin-tr").hidden = lang !== "tr";
+    document.getElementById("metin-en").hidden = lang !== "en";
     document.querySelectorAll(".langs button").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
     });
