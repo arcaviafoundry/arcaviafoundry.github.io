@@ -3,6 +3,7 @@ const translations = [
   ['data-en', 'textContent'],
   ['data-en-label', 'aria-label'],
   ['data-en-alt', 'alt'],
+  ['data-en-src', 'src'],
 ].flatMap(([attribute, target]) =>
   Array.from(document.querySelectorAll('[' + attribute + ']'), (element) => ({
     element,
@@ -34,7 +35,31 @@ function renderLanguage(language) {
   languageButton.setAttribute('aria-label', english ? 'Türkçeye geç' : 'Switch to English');
 }
 
+function storedLanguage() {
+  try {
+    return localStorage.getItem('language');
+  } catch {
+    return null;
+  }
+}
+
+function saveLanguage(language) {
+  try {
+    localStorage.setItem('language', language);
+  } catch {
+    // Gizli sekme vb. durumlarda kaydetmeden devam et
+  }
+}
+
+const browserLanguage = (navigator.languages || [navigator.language]).some((code) => code && code.toLowerCase().startsWith('tr')) ? 'tr' : 'en';
+const initialLanguage = storedLanguage() || browserLanguage;
+if (initialLanguage === 'en') {
+  renderLanguage('en');
+}
+
 languageButton.hidden = false;
 languageButton.addEventListener('click', () => {
-  renderLanguage(document.documentElement.lang === 'tr' ? 'en' : 'tr');
+  const next = document.documentElement.lang === 'tr' ? 'en' : 'tr';
+  renderLanguage(next);
+  saveLanguage(next);
 });
