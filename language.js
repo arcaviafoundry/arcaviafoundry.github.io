@@ -30,7 +30,10 @@ function renderLanguage(language) {
     url.searchParams.set('hl', language);
     link.href = url.href;
   }
-  languageButton.textContent = english ? 'TR' : 'EN';
+  // Ana sayfada düğmenin içinde TR ve EN yan yana durur; diğer sayfalarda tek yazı vardır
+  if (!languageButton.firstElementChild) {
+    languageButton.textContent = english ? 'TR' : 'EN';
+  }
   languageButton.lang = english ? 'tr' : 'en';
   languageButton.setAttribute('aria-label', english ? 'Türkçeye geç' : 'Switch to English');
 }

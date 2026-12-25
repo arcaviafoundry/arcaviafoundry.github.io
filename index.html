@@ -3,144 +3,225 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#5f1c15">
-  <meta name="description" content="Arcavia Foundry’nin mobil oyunlarını keşfet: Makarayız Abi: Hamam Böceği ve Çiğ Köfte Oyunu: Yemek Yapma.">
+  <meta name="theme-color" content="#150b1c">
+  <meta name="description" content="Arcavia Foundry’nin mobil oyunları: Makarayız Abi, Doze &amp; Go ve Çiğ Köfte Oyunu.">
   <title>Arcavia Foundry · Mobil Oyunlar</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="language.js" defer></script>
-  <script src="motion.js" defer></script>
+  <link rel="icon" href="logo.webp">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="language.js?v=2" defer></script>
+  <script src="tanitim.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#oyunlar" data-en="Skip to games">Oyunlara geç</a>
-  <header class="site-header" id="baslangic">
-    <div class="shell header-inner">
-      <a class="brand" href="#baslangic" aria-label="Arcavia Foundry">
-        <img src="arcavia-foundry-gold.png" width="1882" height="836" alt="">
-      </a>
-      <nav class="site-nav" aria-label="Ana menü" data-en-label="Main navigation">
-        <a href="#tum-oyunlar" data-en="Games">Oyunlar</a>
-        <a href="#destek" data-en="Support">Destek</a>
-        <button class="language-toggle" type="button" lang="en" aria-label="Switch to English" hidden>EN</button>
-      </nav>
+  <header>
+    <div class="brand">
+      <img src="logo.webp" width="197" height="140" alt="">
+      <div>
+        <h1>Arcavia Foundry</h1>
+        <p data-en="Mobile game studio">Mobil oyun stüdyosu</p>
+      </div>
     </div>
+    <nav aria-label="Site" data-en-label="Site">
+      <a class="wide" href="https://play.google.com/store/apps/developer?id=Arcavia+Foundry&amp;hl=tr" data-store data-en="All games on Google Play">Google Play’de tüm oyunlar</a>
+      <button class="wide" type="button" data-panel="iletisim" data-en="Contact" hidden>İletişim</button>
+      <button class="language-toggle" type="button" lang="en" aria-label="Switch to English" hidden><span>TR</span><span>EN</span></button>
+    </nav>
   </header>
-
-  <main id="oyunlar">
-    <section class="hero" aria-labelledby="makarayiz-title">
-      <div class="hero-inner shell">
-        <div class="hero-copy">
-          <p class="label" data-en="Featured game">Öne çıkan oyun</p>
-          <h1 id="makarayiz-title">
-            <span>Makarayız Abi:</span>
-            <span class="accent" data-en="Cockroach Game">Hamam Böceği</span>
-          </h1>
-          <p class="hero-description" data-en="Hit the streets of Istanbul as Hamamcan. Find a job, face off against the diva and race through traffic in HamamRacer.">Hamamcan’la İstanbul sokaklarına çık. İş bul, sahnede divayla kapış ve HamamRacer’da trafiğe karış.</p>
-          <div class="actions">
-            <a class="store-link" href="https://play.google.com/store/apps/details?id=com.arcavia.hamambocegi&amp;hl=tr" data-store>
-              <span class="play-mark" aria-hidden="true"></span><span data-en="Get it on Google Play">Google Play’de aç</span>
-            </a>
-            <a class="privacy-link" href="makarayiz-abi-gizlilik.html" data-en="Privacy policy">Gizlilik politikası</a>
+  <main>
+    <section class="poster hamam" aria-labelledby="hamam-ad">
+      <div class="inner">
+        <div class="art"><img class="back" src="bogaz.webp" width="1672" height="941" alt=""><img class="hamamcan" src="hamamcan.webp" width="975" height="1200" alt=""></div>
+        <div class="copy">
+          <h2 id="hamam-ad">Makarayız Abi</h2>
+          <p class="kind" data-en="Cockroach Game">Hamam Böceği</p>
+          <p class="line" data-en="Find a job in Istanbul, face off against the diva and race through traffic.">İstanbul sokaklarında iş bul, sahnede divayla kapış, trafikte yarış.</p>
+          <div class="acts">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.arcavia.hamambocegi&amp;hl=tr" data-store data-en="Get it on Google Play">Google Play’de aç</a>
+            <button class="more" type="button" data-panel="hamam-tanitim" data-en="About the game" hidden>Oyunu tanı</button>
           </div>
         </div>
-        <img class="hero-character" src="hamamcan.png" width="1128" height="1394" alt="" fetchpriority="high">
       </div>
     </section>
-
-    <section class="games shell" id="tum-oyunlar" aria-labelledby="games-title">
-      <div class="games-head">
-        <p class="label" data-en="Our games">Oyunlarımız</p>
-        <h2 id="games-title" data-en="Pick your next game">Sıradaki oyununu seç</h2>
+    <section class="poster doze" aria-labelledby="doze-ad">
+      <div class="inner">
+        <div class="art"><img class="back" src="kosu.webp" width="1820" height="762" alt=""></div>
+        <div class="copy">
+          <h2 id="doze-ad">Doze &amp; Go</h2>
+          <p class="kind" data-en="Timing Puzzle">Zeka Oyunu</p>
+          <p class="line" data-en="Look, close your eyes and run. Reach your bed before Jelly.">Bak, gözünü kapat ve koş. Jöle yakalamadan yatağına ulaş.</p>
+          <div class="acts">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.arcavia.dozeandgo&amp;hl=tr" data-store data-en="Get it on Google Play">Google Play’de aç</a>
+            <button class="more" type="button" data-panel="doze-tanitim" data-en="About the game" hidden>Oyunu tanı</button>
+          </div>
+        </div>
       </div>
-      <div class="game-grid">
-        <article class="game-card" style="--accent: #c9a2ff">
-          <div class="card-media">
-            <span class="card-badge" data-en="New">Yeni</span>
-            <img src="gozunu-kapat-tr.png" data-en-src="gozunu-kapat-en.png" width="1024" height="500" loading="lazy" alt="Doze &amp; Go: atkılı karakter taş yolda koşuyor, arkasında mor Jöle" data-en-alt="Doze &amp; Go: the scarf character runs along a stone path with the purple Jelly behind">
+    </section>
+    <section class="poster ustam" aria-labelledby="ustam-ad">
+      <div class="inner">
+        <div class="art"><img class="back" src="ustam.webp" width="1793" height="877" alt=""></div>
+        <div class="copy">
+          <h2 id="ustam-ad" data-en="Ustam Çiğköfte">Çiğ Köfte Oyunu</h2>
+          <p class="kind" data-en="Cooking Game">Yemek Yapma</p>
+          <p class="line" data-en="Run your own shop, roll the wraps and serve every order in time.">Kendi dükkânını işlet, dürümü sar, siparişi süre dolmadan yetiştir.</p>
+          <div class="acts">
+            <a class="play" href="https://play.google.com/store/apps/details?id=tr.ustanin.cigkofte&amp;hl=tr" data-store data-en="Get it on Google Play">Google Play’de aç</a>
+            <button class="more" type="button" data-panel="ustam-tanitim" data-en="About the game" hidden>Oyunu tanı</button>
           </div>
-          <div class="card-body">
-            <p class="label" data-en="Timing puzzle">Zeka oyunu</p>
-            <h3 data-en="Doze &amp; Go: Timing Puzzle">Doze &amp; Go: Zeka Oyunu</h3>
-            <p data-en="Look, close your eyes and run! Time the traps and reach your bed before Jelly.">Bak, gözünü kapat ve koş! Tuzakları zamanla, Jöle yakalamadan yatağına ulaş.</p>
-            <div class="actions">
-              <a class="store-link" href="https://play.google.com/store/apps/details?id=com.arcavia.dozeandgo&amp;hl=tr" data-store>
-                <span class="play-mark" aria-hidden="true"></span><span data-en="Get it on Google Play">Google Play’de aç</span>
-              </a>
-              <a class="privacy-link" href="gozunu-kapat-gizlilik.html" data-en="Privacy policy">Gizlilik politikası</a>
-            </div>
+        </div>
+      </div>
+    </section>
+    <section class="poster globe" aria-labelledby="globe-ad">
+      <div class="inner">
+        <div class="art"><img class="back" src="globe-kure.webp" width="1900" height="1230" alt=""><img class="kartopu" src="kartopu.webp" width="494" height="629" alt=""></div>
+        <div class="copy">
+          <h2 id="globe-ad">Globe Dash</h2>
+          <p class="kind" data-en="Endless Runner">Sonsuz Koşu</p>
+          <p class="line" data-en="Tap to shake the globe and float over the obstacles.">Dokun, küreyi salla, engellerin üstünden süzül.</p>
+          <div class="acts">
+            <span class="soon" data-en="Coming soon">Yakında</span>
+            <button class="more" type="button" data-panel="globe-tanitim" data-en="About the game" hidden>Oyunu tanı</button>
           </div>
-        </article>
-
-        <article class="game-card" style="--accent: #ffb76b">
-          <div class="card-media card-media-hamam">
-            <img src="hamamcan.png" width="1128" height="1394" loading="lazy" alt="Hamamcan karakteri" data-en-alt="The Hamamcan character">
-          </div>
-          <div class="card-body">
-            <p class="label" data-en="Street adventure">Sokak macerası</p>
-            <h3 data-en="Makarayız Abi: Cockroach Game">Makarayız Abi: Hamam Böceği</h3>
-            <p data-en="Find a job, face off against the diva and race through traffic in HamamRacer.">İş bul, sahnede divayla kapış ve HamamRacer’da trafiğe karış.</p>
-            <div class="actions">
-              <a class="store-link" href="https://play.google.com/store/apps/details?id=com.arcavia.hamambocegi&amp;hl=tr" data-store>
-                <span class="play-mark" aria-hidden="true"></span><span data-en="Get it on Google Play">Google Play’de aç</span>
-              </a>
-              <a class="privacy-link" href="makarayiz-abi-gizlilik.html" data-en="Privacy policy">Gizlilik politikası</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="game-card" style="--accent: #ff8a5c">
-          <div class="card-media">
-            <img src="cig-kofte.png" width="1024" height="500" loading="lazy" alt="Ustam Çiğköfte tezgâhı, çiğ köfte dürümü ve telefon ekranında oynanış" data-en-alt="The Ustam Çiğköfte counter, a çiğ köfte wrap and gameplay on a phone">
-          </div>
-          <div class="card-body">
-            <p class="label" data-en="Cooking simulation">Yemek yapma simülasyonu</p>
-            <h3 data-en="Ustam Çiğköfte: Cooking Game">Çiğ Köfte Oyunu: Yemek Yapma</h3>
-            <p data-en="Run your own çiğ köfte shop. Choose the right ingredients, roll the wraps and serve every order before time runs out.">Kendi çiğ köfte dükkânını işlet. Doğru malzemeleri seç, dürümleri sar ve siparişleri süre dolmadan yetiştir.</p>
-            <div class="actions">
-              <a class="store-link" href="https://play.google.com/store/apps/details?id=tr.ustanin.cigkofte&amp;hl=tr" data-store>
-                <span class="play-mark" aria-hidden="true"></span><span data-en="Get it on Google Play">Google Play’de aç</span>
-              </a>
-              <a class="privacy-link" href="ustam-gizlilik.html" data-en="Privacy policy">Gizlilik politikası</a>
-            </div>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer" id="destek">
-    <div class="shell footer-grid">
-      <div class="footer-brand">
-        <a class="brand" href="#baslangic" aria-label="Arcavia Foundry">
-          <img src="arcavia-foundry-gold.png" width="1882" height="836" alt="" loading="lazy">
-        </a>
-        <p data-en="Mobile games from Arcavia Foundry.">Arcavia Foundry’den mobil oyunlar.</p>
-      </div>
-      <nav class="footer-col" aria-label="Oyunlar" data-en-label="Games">
-        <p class="label" data-en="Games">Oyunlar</p>
-        <ul>
-          <li><a href="https://play.google.com/store/apps/details?id=com.arcavia.dozeandgo&amp;hl=tr" data-store data-en="Doze &amp; Go: Timing Puzzle">Doze &amp; Go: Zeka Oyunu</a></li>
-          <li><a href="https://play.google.com/store/apps/details?id=com.arcavia.hamambocegi&amp;hl=tr" data-store data-en="Makarayız Abi: Cockroach Game">Makarayız Abi: Hamam Böceği</a></li>
-          <li><a href="https://play.google.com/store/apps/details?id=tr.ustanin.cigkofte&amp;hl=tr" data-store data-en="Ustam Çiğköfte: Cooking Game">Çiğ Köfte Oyunu: Yemek Yapma</a></li>
-        </ul>
-      </nav>
-      <nav class="footer-col" aria-label="Gizlilik" data-en-label="Privacy">
-        <p class="label" data-en="Privacy">Gizlilik</p>
-        <ul>
-          <li><a href="gozunu-kapat-gizlilik.html" data-en="Doze &amp; Go">Doze &amp; Go</a></li>
-          <li><a href="makarayiz-abi-gizlilik.html">Makarayız Abi</a></li>
-          <li><a href="ustam-gizlilik.html" data-en="Ustam Çiğköfte">Çiğ Köfte Oyunu</a></li>
-          <li><a href="globe-dash-gizlilik.html" data-en="Globe Dash">Globe Dash</a></li>
-        </ul>
-      </nav>
-      <div class="footer-col">
-        <p class="label" data-en="Support">Destek</p>
-        <a class="mail-link" href="mailto:arcaviafoundry.support@gmail.com">arcaviafoundry.support@gmail.com</a>
-      </div>
-    </div>
-    <div class="shell footer-bottom">
-      <p>© <span data-year>2026</span> Arcavia Foundry</p>
-      <a href="#baslangic" class="to-top" data-en="Back to top ↑">Başa dön ↑</a>
+  <footer>
+    <p>© 2026 Arcavia Foundry</p>
+    <div class="links">
+    <a class="long" href="mailto:arcaviafoundry.support@gmail.com">arcaviafoundry.support@gmail.com</a>
+    <button class="short" type="button" data-panel="iletisim" data-en="Contact" hidden>İletişim</button>
+    <details>
+      <summary data-en="Privacy policies">Gizlilik politikaları</summary>
+      <ul>
+        <li><a href="makarayiz-abi-gizlilik.html">Makarayız Abi</a></li>
+        <li><a href="gozunu-kapat-gizlilik.html">Doze &amp; Go</a></li>
+        <li><a href="ustam-gizlilik.html" data-en="Ustam Çiğköfte">Çiğ Köfte Oyunu</a></li>
+        <li><a href="globe-dash-gizlilik.html">Globe Dash</a></li>
+      </ul>
+    </details>
     </div>
   </footer>
+  <dialog class="panel hamam" id="hamam-tanitim" aria-labelledby="hamam-baslik">
+    <div class="sheet">
+      <div class="about">
+        <h2 id="hamam-baslik">Makarayız Abi</h2>
+        <p class="kind" data-en="Cockroach Game">Hamam Böceği</p>
+        <p class="desc" data-en="Put on your shades, grab your backpack and become the most charismatic big bro in the neighborhood. Land a job, face the diva, serve döner, take penalties and ride a jet ski on the Bosphorus: a fast, funny Istanbul adventure in nine chapters.">Gözlüğünü tak, sırt çantanı al, mahallenin en karizmatik abisi ol. İş bul, divayla kapış, döner yetiştir, penaltı at, Boğaz’da jet-ski sür: dokuz bölümde komik ve hızlı bir İstanbul macerası.</p>
+        <ul>
+          <li data-en="New chapters: Jet Ski on the Bosphorus and Street Basketball">Yeni bölümler: Boğaz’da Jet-Ski ve Sokak Basketi</li>
+          <li data-en="Three endless modes open from the start: HamamRacer, Jetpack, Jet-Ski">Baştan açık üç sonsuz mod: HamamRacer, Jetpack, Jet-Ski</li>
+          <li data-en="A garage with a tractor, a monster garbage truck, a Christmas sleigh and more">Garajda traktörden çöp canavarına, yılbaşı kızağına araçlar</li>
+          <li data-en="Turkish voice lines and neighborhood humor">Türkçe sesli konuşmalar ve mahalle mizahı</li>
+          <li data-en="Free, offline, one tap to play">Ücretsiz, internetsiz, tek dokunuşla oynanır</li>
+        </ul>
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.arcavia.hamambocegi&amp;hl=tr" data-store data-en="Get it on Google Play">Google Play’de aç</a>
+      </div>
+      <div class="shots six">
+        <figure>
+          <img src="makara-sokak.webp" width="540" height="675" loading="lazy" alt="İstanbul sokaklarında kırıntı toplayarak koşu" data-en-alt="Running through Istanbul streets collecting crumbs">
+          <figcaption data-en="Job Hunt">İş Bulma</figcaption>
+        </figure>
+        <figure>
+          <img src="makara-diva.webp" width="540" height="675" loading="lazy" alt="Sahnede divaya tekme" data-en-alt="A flying kick at the diva on stage">
+          <figcaption data-en="Diva Showdown">Diva’yla Kapışma</figcaption>
+        </figure>
+        <figure>
+          <img src="makara-racer.webp" width="540" height="675" loading="lazy" alt="Trafikte kırmızı yeşil traktörle sürüş" data-en-alt="Driving a tractor through traffic">
+          <figcaption data-en="HamamRacer">HamamRacer</figcaption>
+        </figure>
+        <figure>
+          <img src="makara-doner.webp" width="540" height="675" loading="lazy" alt="Döner restoranında servis" data-en-alt="Waiting tables at the kebab restaurant">
+          <figcaption data-en="Kebab Counter">Döner Tezgâhı</figcaption>
+        </figure>
+        <figure>
+          <img src="makara-penalti.webp" width="540" height="675" loading="lazy" alt="Gün batımında penaltı atışı" data-en-alt="A penalty kick at sunset">
+          <figcaption data-en="Neighborhood Match">Mahalle Maçı</figcaption>
+        </figure>
+        <figure>
+          <img src="makara-jetski.webp" width="540" height="675" loading="lazy" alt="Boğaz’da köprüye doğru jet-ski" data-en-alt="Riding a jet ski towards the Bosphorus bridge">
+          <figcaption data-en="Jet Ski on the Bosphorus">Boğaz’da Jet-Ski</figcaption>
+        </figure>
+      </div>
+      <button class="close" type="button" aria-label="Kapat" data-en-label="Close"></button>
+    </div>
+  </dialog>
+  <dialog class="panel doze" id="doze-tanitim" aria-labelledby="doze-baslik">
+    <div class="sheet">
+      <div class="about">
+        <h2 id="doze-baslik">Doze &amp; Go</h2>
+        <p class="kind" data-en="Timing Puzzle">Zeka Oyunu</p>
+        <p class="desc" data-en="Hold the screen and your sleepy hero runs with eyes closed; let go and they stop to look around. You only see the traps while standing still. But don’t look for too long: sleepy Jelly creeps closer.">Ekrana basılı tut, uykucu kahraman gözlerini kapatıp koşsun; bırak, dursun ve etrafına baksın. Tuzakları yalnızca dururken görürsün. Ama fazla bakma: sen baktıkça uykucu Jöle yaklaşır.</p>
+        <ul>
+          <li data-en="100 levels in 5 worlds, with new traps in each">5 dünyada 100 bölüm, her dünyada yeni tuzaklar</li>
+          <li data-en="Daily Road: a fresh level every day">Günün Yolu: her gün yeni bir bölüm</li>
+          <li data-en="Cute characters to unlock as you collect stars">Yıldız topladıkça açılan sevimli karakterler</li>
+          <li data-en="Play offline, no account needed">İnternetsiz oynanır, hesap gerekmez</li>
+        </ul>
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.arcavia.dozeandgo&amp;hl=tr" data-store data-en="Get it on Google Play">Google Play’de aç</a>
+      </div>
+      <div class="shots">
+        <img src="doze-1-tr.webp" data-en-src="doze-1-en.webp" width="480" height="857" loading="lazy" alt="Doze &amp; Go oyununda bulutların üstündeki yol" data-en-alt="The road above the clouds in Doze &amp; Go">
+        <img src="doze-2-tr.webp" data-en-src="doze-2-en.webp" width="480" height="857" loading="lazy" alt="Kızıl Alarm dünyasında lazerli tuzaklar" data-en-alt="Laser traps in the red alert world">
+        <img src="doze-3-tr.webp" data-en-src="doze-3-en.webp" width="480" height="857" loading="lazy" alt="Karlı Ayaz dünyası" data-en-alt="The snowy frost world">
+      </div>
+      <button class="close" type="button" aria-label="Kapat" data-en-label="Close"></button>
+    </div>
+  </dialog>
+  <dialog class="panel ustam" id="ustam-tanitim" aria-labelledby="ustam-baslik">
+    <div class="sheet">
+      <div class="about">
+        <h2 id="ustam-baslik" data-en="Ustam Çiğköfte">Çiğ Köfte Oyunu</h2>
+        <p class="kind" data-en="Cooking Game">Yemek Yapma</p>
+        <p class="desc" data-en="Run your own shop selling çiğ köfte, a much-loved Turkish street food. Lay out the flatbread, add greens and sauces, roll the wrap and take the payment. Every customer orders differently, so read carefully and be quick.">Kendi çiğ köfte dükkânının başına geç. Lavaşı ser, çiğ köfteyi yay, yeşilliği ve sosu ekle, dürümü sar, hesabı al. Her müşterinin siparişi farklı: dikkatle oku, elini çabuk tut.</p>
+        <ul>
+          <li data-en="30 levels in your first shop">İlk dükkânında 30 bölüm</li>
+          <li data-en="Three branches: Central, University and Mall">Üç şube: Merkez, Üniversite ve AVM</li>
+          <li data-en="Chase your best score in Mastery Mode">Ustalık Modu’nda en yüksek skorunu zorla</li>
+          <li data-en="Daily tasks, achievements and new looks for your shop">Günlük görevler, başarımlar, dükkân için yeni görünümler</li>
+        </ul>
+        <a class="play" href="https://play.google.com/store/apps/details?id=tr.ustanin.cigkofte&amp;hl=tr" data-store data-en="Get it on Google Play">Google Play’de aç</a>
+      </div>
+      <div class="shots">
+        <img src="cigkofte-1.webp" width="1100" height="619" loading="lazy" alt="Tezgâhta dürüm hazırlama" data-en-alt="Preparing a wrap at the counter">
+        <img src="cigkofte-2.webp" width="1100" height="619" loading="lazy" alt="Ustam Çiğköfte dükkânı" data-en-alt="The Ustam Çiğköfte shop">
+        <img src="cigkofte-3.webp" width="1100" height="619" loading="lazy" alt="Kasada hesap alma" data-en-alt="Taking the payment">
+      </div>
+      <button class="close" type="button" aria-label="Kapat" data-en-label="Close"></button>
+    </div>
+  </dialog>
+  <dialog class="panel globe" id="globe-tanitim" aria-labelledby="globe-baslik">
+    <div class="sheet">
+      <div class="about">
+        <h2 id="globe-baslik">Globe Dash</h2>
+        <p class="kind" data-en="Endless Runner">Sonsuz Koşu</p>
+        <p class="desc" data-en="Your little character strolls around a tiny island inside a snow globe. Tap the screen and the globe gives a shake: everything inside floats up and drifts gently back down. Heavy things hop a little, light things float high; learn the timing and glide past them all.">Karakterin bir kar küresinin içindeki küçük adada yürür. Ekrana dokununca küre sallanır, içindeki her şey havalanıp yumuşakça yere iner. Ağır şeyler az, hafif şeyler çok havalanır: zamanlamayı öğren, engelleri aş.</p>
+        <ul>
+          <li data-en="7 globes, from a winter village to a desert oasis">Kış köyünden çöl vahasına 7 farklı küre</li>
+          <li data-en="Adorable characters to unlock with your stars">Yıldızlarla açılan sevimli karakterler</li>
+          <li data-en="A sky that moves from morning to night as you run">Koştukça sabahtan geceye dönen gökyüzü</li>
+          <li data-en="Turn your best run into a gift card for a friend">Rekorunla arkadaşına hediye kartı hazırlama</li>
+        </ul>
+        <p class="soon" data-en="Coming soon to Google Play">Yakında Google Play’de</p>
+      </div>
+      <div class="shots">
+        <img src="globe-1-tr.webp" data-en-src="globe-1-en.webp" width="480" height="853" loading="lazy" alt="Kış köyü küresinde yürüyen Kartopu" data-en-alt="Snowball walking around the winter village globe">
+        <img src="globe-2-tr.webp" data-en-src="globe-2-en.webp" width="480" height="853" loading="lazy" alt="Sakura bahçesi küresi" data-en-alt="The cherry blossom garden globe">
+        <img src="globe-3-tr.webp" data-en-src="globe-3-en.webp" width="480" height="853" loading="lazy" alt="Karakter seçme ekranı" data-en-alt="The character selection screen">
+      </div>
+      <button class="close" type="button" aria-label="Kapat" data-en-label="Close"></button>
+    </div>
+  </dialog>
+  <dialog class="panel contact" id="iletisim" aria-labelledby="iletisim-baslik">
+    <div class="card">
+      <h2 id="iletisim-baslik" data-en="Contact">İletişim</h2>
+      <p class="desc" data-en="Write to us with questions, ideas or anything about our games.">Soruların, önerilerin ve oyunlarımızla ilgili her şey için bize yaz.</p>
+      <p class="mail">arcaviafoundry.support@gmail.com</p>
+      <div class="acts">
+        <button class="play copy-mail" type="button" data-en="Copy address">Adresi kopyala</button>
+        <a class="more" href="mailto:arcaviafoundry.support@gmail.com" data-en="Write an email">E-posta yaz</a>
+      </div>
+      <p class="copied" role="status"></p>
+      <button class="close" type="button" aria-label="Kapat" data-en-label="Close"></button>
+    </div>
+  </dialog>
 </body>
 </html>
