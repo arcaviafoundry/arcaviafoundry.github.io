@@ -1,37 +1,34 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" class="doze" data-baslik="Doze &amp; Go – Gizlilik politikası" data-title="Doze &amp; Go – Privacy policy">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Doze &amp; Go – Gizlilik politikası / Privacy policy</title>
-<style>
-  body { margin: 0; background: #221d47; color: #f6eedf; font: 17px/1.6 system-ui, sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 40px 22px 60px; }
-  h1 { font-size: 28px; margin: 0 0 4px; }
-  h2 { font-size: 20px; margin: 36px 0 8px; color: #e2b95c; }
-  p, li { color: #e9e0ee; }
-  .date { color: #d6cbdc; opacity: .8; margin-bottom: 28px; }
-  hr { border: 0; border-top: 1px solid #4a3d70; margin: 44px 0; }
-  a { color: #e2b95c; }
-  .langs { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 24px; }
-  .langs button { font: inherit; font-size: 15px; font-weight: 600; color: #f6eedf; background: #3a3168; border: 1px solid #4a3d70;
-    border-radius: 999px; padding: 6px 16px; cursor: pointer; }
-  .langs button[aria-pressed="true"] { background: #e2b95c; color: #221d47; border-color: #e2b95c; }
-  section[hidden] { display: none; }
-</style>
+<meta name="theme-color" content="#150b1c">
+<link rel="icon" href="logo.webp">
+<link rel="stylesheet" href="gizlilik.css">
+<script src="gizlilik.js"></script>
 </head>
 <body>
+<!-- Dosya adı Play ve AdMob bağlantıları için aynı kalır. -->
+<header class="bar">
+  <a class="brand" href="./">
+    <img src="logo.webp" width="197" height="140" alt="">
+    <span><strong>Arcavia Foundry</strong><span data-metin="tr" lang="tr">Mobil oyun stüdyosu</span><span data-metin="en" lang="en">Mobile game studio</span></span>
+  </a>
+  <div class="langs" role="group" aria-label="Dil / Language" hidden>
+    <button type="button" data-lang="tr" aria-label="Türkçe">TR</button>
+    <button type="button" data-lang="en" aria-label="English">EN</button>
+  </div>
+</header>
 <main>
-<!-- Oyunun adı bütün dillerde "Doze & Go" (19 Aralık 2026'da Türkçe ad da değişti). Dosya adı (gozunu-kapat-gizlilik.html) Play ve AdMob bağlantıları için aynı kalır. -->
-<nav class="langs" aria-label="Dil / Language">
-  <button type="button" data-lang="tr" aria-pressed="true">TR</button>
-  <button type="button" data-lang="en" aria-pressed="false">EN</button>
-</nav>
-
-<section lang="tr" id="metin-tr">
-<h1>Doze &amp; Go – Gizlilik politikası</h1>
-<p class="date">Son güncelleme: 19 Aralık 2026</p>
-
+<article data-metin="tr" lang="tr">
+<div class="title">
+  <h1>Doze &amp; Go</h1>
+  <p>Gizlilik politikası</p>
+  <p class="date">Son güncelleme: 19 Aralık 2026</p>
+</div>
+<div class="text-wrap"><div class="text">
 <p>Bu politika, Arcavia Foundry tarafından Android için yayımlanan <b>Doze &amp; Go</b> oyununu kapsar.</p>
 
 <h2>Topladığımız bilgiler</h2>
@@ -55,13 +52,15 @@
 
 <h2>İletişim</h2>
 <p>Sorular için: <a href="mailto:arcaviafoundry.support@gmail.com">arcaviafoundry.support@gmail.com</a></p>
-
-</section>
-
-<section lang="en" id="metin-en" hidden>
-<h1>Doze &amp; Go – Privacy policy</h1>
-<p class="date">Last updated: December 19, 2026</p>
-
+</div></div>
+</article>
+<article data-metin="en" lang="en">
+<div class="title">
+  <h1>Doze &amp; Go</h1>
+  <p>Privacy policy</p>
+  <p class="date">Last updated: December 19, 2026</p>
+</div>
+<div class="text-wrap"><div class="text">
 <p>This policy covers the Android game <b>Doze &amp; Go</b>, published by Arcavia Foundry.</p>
 
 <h2>Information we collect</h2>
@@ -85,26 +84,17 @@
 
 <h2>Contact</h2>
 <p>Questions: <a href="mailto:arcaviafoundry.support@gmail.com">arcaviafoundry.support@gmail.com</a></p>
-</section>
+</div></div>
+</article>
 </main>
-<script>
-// Dil: adresteki #tr / #en, yoksa tarayıcının dili (Türkçe değilse İngilizce)
-(function () {
-  function show(lang) {
-    document.documentElement.lang = lang;
-    document.getElementById("metin-tr").hidden = lang !== "tr";
-    document.getElementById("metin-en").hidden = lang !== "en";
-    document.querySelectorAll(".langs button").forEach(function (b) {
-      b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
-    });
-    document.title = lang === "tr" ? "Doze & Go – Gizlilik politikası" : "Doze & Go – Privacy policy";
-  }
-  document.querySelectorAll(".langs button").forEach(function (b) {
-    b.addEventListener("click", function () { show(b.dataset.lang); history.replaceState(null, "", "#" + b.dataset.lang); });
-  });
-  var h = location.hash.slice(1);
-  show(h === "tr" || h === "en" ? h : ((navigator.language || "").toLowerCase().indexOf("tr") === 0 ? "tr" : "en"));
-})();
-</script>
+<footer>
+  <p>© 2026 Arcavia Foundry</p>
+  <nav aria-label="Gizlilik politikaları / Privacy policies">
+    <a href="makarayiz-abi-gizlilik.html">Makarayız Abi</a>
+    <a href="gozunu-kapat-gizlilik.html" aria-current="page">Doze &amp; Go</a>
+    <a href="ustam-gizlilik.html"><span data-metin="tr" lang="tr">Çiğ Köfte Oyunu</span><span data-metin="en" lang="en">Ustam Çiğköfte</span></a>
+    <a href="globe-dash-gizlilik.html">Globe Dash</a>
+  </nav>
+</footer>
 </body>
 </html>
