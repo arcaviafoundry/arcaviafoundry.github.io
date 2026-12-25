@@ -115,9 +115,8 @@ nav .wide, .links .short { padding: 0; border: 0; background: none; cursor: poin
 .shots.six { grid-template-columns: repeat(3, 1fr); gap: 14px 10px; }
 .shots figure { margin: 0; }
 .shots figure img:first-child { grid-column: auto; }
-.panel:is(.hamam, .globe) .sheet { align-items: start; }
-.panel.globe .shots { gap: 14px 10px; }
-.note { margin-top: 18px; font-size: .92rem; opacity: .8; }
+@media (min-width: 861px) { .panel.globe .sheet { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); } }
+.panel.globe .shots { grid-template-columns: repeat(4, 1fr); }
 figcaption { margin-top: 6px; font-weight: 600; font-size: .98rem; line-height: 1.2; }
 .contact { width: min(520px, 100vw - 32px); background: #2a1836; --accent: var(--copper); }
 .card { position: relative; padding: clamp(26px, 5vw, 40px); }
@@ -204,7 +203,7 @@ figcaption { margin-top: 6px; font-weight: 600; font-size: .98rem; line-height: 
   .panel:is(.doze, .globe) .shots img { width: 46%; }
   .shots figure { flex: none; width: 52%; scroll-snap-align: start; }
   .shots { align-items: flex-start; }
-  .shots.six figure img, .panel.globe .shots figure img { width: 100%; }
+  .shots.six figure img { width: 100%; }
   .contact { width: calc(100vw - 32px); }
 }
 @media (max-height: 480px) and (min-aspect-ratio: 1/1) {
